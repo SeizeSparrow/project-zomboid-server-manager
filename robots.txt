@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://seizesparrow.github.io/project-zomboid-server-manager/sitemap.xml

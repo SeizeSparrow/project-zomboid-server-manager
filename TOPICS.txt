@@ -1,0 +1,15 @@
+project-zomboid
+project-zomboid-windows
+project-zomboid-offline
+project-zomboid-tool
+project-zomboid-save-editor
+project-zomboid-config-editor
+project-zomboid-profile-manager
+project-zomboid-server-manager
+project-zomboid-server-manager-windows
+project-zomboid-edit-server-settings
+project-zomboid-enable-mods
+project-zomboid-create-backups
+project-zomboid-saved-profiles
+project-zomboid-quick-restore
+project-zomboid-comparison-view
